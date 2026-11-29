@@ -1494,8 +1494,8 @@
       "bid": "At-large"
     },
     {
-      "team": "Iowa",
-      "rating": 74.196862,
+      "team": "Indiana",
+      "rating": 69.955345,
       "classification": "fbs",
       "conference": "Big Ten",
       "wins": 10,
@@ -1503,143 +1503,143 @@
       "ties": 0,
       "games": [
         {
-          "id": "401858426",
+          "id": "401858425",
           "week": 1,
-          "date": "2026-09-05T20:15:00.000Z",
-          "opponent": "Northern Illinois",
+          "date": "2026-09-05T16:00:00.000Z",
+          "opponent": "North Texas",
           "venue": "H",
-          "scored": 40,
-          "allowed": 0,
+          "scored": 52,
+          "allowed": 16,
           "result": "W",
-          "halftimeMargin": 33
+          "halftimeMargin": 18
         },
         {
-          "id": "401856788",
+          "id": "401858439",
           "week": 2,
-          "date": "2026-09-12T23:30:00.000Z",
-          "opponent": "Iowa State",
-          "venue": "H",
-          "scored": 16,
-          "allowed": 13,
-          "result": "W",
-          "halftimeMargin": 0
-        },
-        {
-          "id": "401858471",
-          "week": 3,
-          "date": "2026-09-19T20:00:00.000Z",
-          "opponent": "Northern Iowa",
+          "date": "2026-09-12T16:00:00.000Z",
+          "opponent": "Howard",
           "venue": "H",
           "scored": 55,
           "allowed": 0,
           "result": "W",
-          "halftimeMargin": 42
+          "halftimeMargin": 41
         },
         {
-          "id": "401858463",
+          "id": "401858449",
+          "week": 3,
+          "date": "2026-09-19T20:00:00.000Z",
+          "opponent": "Western Kentucky",
+          "venue": "H",
+          "scored": 38,
+          "allowed": 0,
+          "result": "W",
+          "halftimeMargin": 14
+        },
+        {
+          "id": "401858461",
           "week": 4,
-          "date": "2026-09-26T19:30:00.000Z",
-          "opponent": "Michigan",
+          "date": "2026-09-26T00:00:00.000Z",
+          "opponent": "Northwestern",
+          "venue": "H",
+          "scored": 29,
+          "allowed": 23,
+          "result": "W",
+          "halftimeMargin": 12
+        },
+        {
+          "id": "401858477",
+          "week": 5,
+          "date": "2026-10-04T00:00:00.000Z",
+          "opponent": "Rutgers",
+          "venue": "A",
+          "scored": 47,
+          "allowed": 15,
+          "result": "W",
+          "halftimeMargin": 23
+        },
+        {
+          "id": "401858481",
+          "week": 6,
+          "date": "2026-10-10T16:00:00.000Z",
+          "opponent": "Nebraska",
           "venue": "A",
           "scored": 20,
+          "allowed": 17,
+          "result": "W",
+          "halftimeMargin": -7
+        },
+        {
+          "id": "401858488",
+          "week": 7,
+          "date": "2026-10-17T16:00:00.000Z",
+          "opponent": "Ohio State",
+          "venue": "H",
+          "scored": 15,
           "allowed": 19,
+          "result": "L",
+          "halftimeMargin": -3
+        },
+        {
+          "id": "401858496",
+          "week": 8,
+          "date": "2026-10-24T16:00:00.000Z",
+          "opponent": "Michigan",
+          "venue": "A",
+          "scored": 13,
+          "allowed": 6,
+          "result": "W",
+          "halftimeMargin": 6
+        },
+        {
+          "id": "401858501",
+          "week": 9,
+          "date": "2026-10-31T19:30:00.000Z",
+          "opponent": "Minnesota",
+          "venue": "H",
+          "scored": 23,
+          "allowed": 16,
           "result": "W",
           "halftimeMargin": -3
         },
         {
-          "id": "401858473",
-          "week": 5,
-          "date": "2026-10-03T19:30:00.000Z",
-          "opponent": "Ohio State",
+          "id": "401858518",
+          "week": 11,
+          "date": "2026-11-14T20:30:00.000Z",
+          "opponent": "USC",
           "venue": "H",
-          "scored": 14,
-          "allowed": 31,
-          "result": "L",
-          "halftimeMargin": -11
+          "scored": 27,
+          "allowed": 13,
+          "result": "W",
+          "halftimeMargin": 0
         },
         {
-          "id": "401858487",
-          "week": 6,
-          "date": "2026-10-10T01:00:00.000Z",
+          "id": "401858535",
+          "week": 12,
+          "date": "2026-11-21T20:30:00.000Z",
           "opponent": "Washington",
           "venue": "A",
-          "scored": 41,
-          "allowed": 24,
-          "result": "W",
-          "halftimeMargin": 24
-        },
-        {
-          "id": "401858497",
-          "week": 8,
-          "date": "2026-10-24T19:30:00.000Z",
-          "opponent": "Minnesota",
-          "venue": "A",
-          "scored": 10,
-          "allowed": 13,
+          "scored": 24,
+          "allowed": 27,
           "result": "L",
           "halftimeMargin": 0
         },
         {
-          "id": "401858502",
-          "week": 9,
-          "date": "2026-10-31T16:00:00.000Z",
-          "opponent": "Wisconsin",
-          "venue": "H",
-          "scored": 30,
-          "allowed": 0,
-          "result": "W",
-          "halftimeMargin": 20
-        },
-        {
-          "id": "401858513",
-          "week": 10,
-          "date": "2026-11-08T00:30:00.000Z",
-          "opponent": "Northwestern",
-          "venue": "A",
-          "scored": 24,
-          "allowed": 10,
-          "result": "W",
-          "halftimeMargin": 14
-        },
-        {
-          "id": "401858519",
-          "week": 11,
-          "date": "2026-11-15T00:30:00.000Z",
+          "id": "401858538",
+          "week": 13,
+          "date": "2026-11-29T00:00:00.000Z",
           "opponent": "Purdue",
           "venue": "H",
-          "scored": 28,
-          "allowed": 7,
+          "scored": 41,
+          "allowed": 14,
           "result": "W",
-          "halftimeMargin": 14
-        },
-        {
-          "id": "401858527",
-          "week": 12,
-          "date": "2026-11-21T19:30:00.000Z",
-          "opponent": "Illinois",
-          "venue": "A",
-          "scored": 34,
-          "allowed": 17,
-          "result": "W",
-          "halftimeMargin": 0
-        },
-        {
-          "id": "401858536",
-          "week": 13,
-          "date": "2026-11-27T17:08:00.000Z",
-          "opponent": "Nebraska",
-          "venue": "H",
-          "scored": 31,
-          "allowed": 7,
-          "result": "W",
-          "halftimeMargin": 3
+          "halftimeMargin": 13
         }
       ],
-      "rank": 11,
-      "divisionRank": 11,
-      "scheduleStrength": 55.193237,
+      "rank": 17,
+      "divisionRank": 17,
+      "scheduleStrength": 53.038678,
       "seed": 11,
-      "modelRank": 11,
+      "modelRank": 17,
       "bid": "Big Ten champ"
     },
     {
@@ -1948,13 +1948,19 @@
           "method": "model rating"
         }
       ],
-      "selection": "projected regular-season standings",
-      "titleGame": null
+      "selection": "scheduled championship matchup",
+      "titleGame": {
+        "id": "401858318",
+        "home": "Miami",
+        "away": "Wake Forest",
+        "projected": true,
+        "homeMargin": -3.0318539999999956
+      }
     },
     "Big Ten": {
-      "team": "Iowa",
+      "team": "Indiana",
       "finalists": [
-        "Iowa",
+        "UCLA",
         "Indiana"
       ],
       "standings": [
@@ -2123,8 +2129,14 @@
           "method": "model rating"
         }
       ],
-      "selection": "projected regular-season standings",
-      "titleGame": null
+      "selection": "scheduled championship matchup",
+      "titleGame": {
+        "id": "401869534",
+        "home": "UCLA",
+        "away": "Indiana",
+        "projected": true,
+        "homeMargin": -3.58261499999999
+      }
     },
     "Big 12": {
       "team": "Utah",
@@ -2280,8 +2292,14 @@
           "method": "head-to-head"
         }
       ],
-      "selection": "projected regular-season standings",
-      "titleGame": null
+      "selection": "scheduled championship matchup",
+      "titleGame": {
+        "id": "401869533",
+        "home": "Utah",
+        "away": "Texas Tech",
+        "projected": true,
+        "homeMargin": 9.10530700000001
+      }
     },
     "SEC": {
       "team": "Georgia",
@@ -2450,8 +2468,14 @@
           "method": "model rating"
         }
       ],
-      "selection": "projected regular-season standings",
-      "titleGame": null
+      "selection": "scheduled championship matchup",
+      "titleGame": {
+        "id": "401869545",
+        "home": "Georgia",
+        "away": "Texas",
+        "projected": true,
+        "homeMargin": 8.531008999999997
+      }
     }
   },
   "conferenceResults": [
@@ -5189,7 +5213,7 @@
     },
     {
       "home": "Wake Forest",
-      "away": "Iowa",
+      "away": "Indiana",
       "winner": "Wake Forest",
       "neutral": false
     },
