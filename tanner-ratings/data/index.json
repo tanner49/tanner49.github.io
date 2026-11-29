@@ -134,6 +134,20 @@
         "path": "share/2026/week-13/conferences",
         "version": "a5dcf58043d9"
       }
+    },
+    {
+      "season": 2026,
+      "week": 14,
+      "path": "2026/week-14.json",
+      "comparisonPath": "comparisons/2026/week-14.json",
+      "playoff": {
+        "path": "share/2026/week-14/playoff.json",
+        "version": "581a2ebb2597"
+      },
+      "conferenceCharts": {
+        "path": "share/2026/week-14/conferences",
+        "version": "5cc20fe7e800"
+      }
     }
   ]
 }
