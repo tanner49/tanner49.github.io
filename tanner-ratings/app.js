@@ -175,12 +175,15 @@ function renderShareGraphic() {
   const hasPlayoff = Boolean(entry && entry.playoff);
   document.querySelector('[data-share="playoff"]').hidden = !hasPlayoff;
   if (selectedShare === 'playoff' && !hasPlayoff) selectedShare = 'top10';
+  const officialPlayoff = Boolean(entry?.playoff?.official);
   $('playoff-method').hidden = !hasPlayoff;
+  $('playoff-model-description').hidden = officialPlayoff;
+  $('playoff-official-description').hidden = !officialPlayoff;
   $('playoff-data').href = hasPlayoff ? entry.playoff.path : '#';
   $('share-image').width = 1200;
   $('share-image').height = selectedShare === 'playoff' ? 850 : 630;
   const path = `share/${snapshot.season}/week-${String(snapshot.week).padStart(2, '0')}/${selectedShare}.png?v=${encodeURIComponent($('share-image').dataset.version || '1')}`;
-  const title = {playoff: 'Projected 12-team playoff bracket with conference champions and automatic bids', top10: 'FBS Top 10', matchups: 'FBS games to watch', schedules: 'FBS toughest schedules played', brawlers: 'Brawlers: competitive game support among the FBS Top 50', cupcakes: 'Cupcake Annihilators: dominance against weaker opponents'}[selectedShare];
+  const title = {playoff: officialPlayoff ? 'Official CFP bracket with Prove It picks to advance' : 'Projected 12-team playoff bracket with conference champions and automatic bids', top10: 'FBS Top 10', matchups: officialPlayoff ? 'All four CFP first-round games with kickoff times and Prove It lines' : 'FBS games to watch', schedules: 'FBS toughest schedules played', brawlers: 'Brawlers: competitive game support among the FBS Top 50', cupcakes: 'Cupcake Annihilators: dominance against weaker opponents'}[selectedShare];
   $('share-image').src = path;
   $('profile-data').href = `share/${snapshot.season}/week-${String(snapshot.week).padStart(2, '0')}/profile-metrics.json`;
   $('share-image').alt = `${snapshot.season} Week ${snapshot.week}: ${title}`;

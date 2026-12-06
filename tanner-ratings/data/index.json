@@ -156,7 +156,8 @@
       "comparisonPath": "comparisons/2026/week-15.json",
       "playoff": {
         "path": "share/2026/week-15/playoff.json",
-        "version": "9b70659edc18"
+        "version": "91e5c5fbfe32",
+        "official": true
       },
       "conferenceCharts": {
         "path": "share/2026/week-15/conferences",
