@@ -163,6 +163,21 @@
         "path": "share/2026/week-15/conferences",
         "version": "8f54bd512f66"
       }
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "path": "2026/week-16.json",
+      "comparisonPath": "comparisons/2026/week-16.json",
+      "playoff": {
+        "path": "share/2026/week-16/playoff.json",
+        "version": "ec3216b34a45",
+        "official": true
+      },
+      "conferenceCharts": {
+        "path": "share/2026/week-16/conferences",
+        "version": "9817c4ceea10"
+      }
     }
   ]
 }

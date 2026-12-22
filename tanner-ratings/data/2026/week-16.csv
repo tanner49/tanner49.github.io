@@ -1,0 +1,715 @@
+rank,divisionRank,team,classification,conference,rating,wins,losses,ties,scheduleStrength
+1,1,Georgia,fbs,SEC,88.532988,12,1,0,58.914375
+2,2,Notre Dame,fbs,FBS Independents,83.030876,11,1,0,54.974864
+3,3,Utah,fbs,Big 12,81.164249,13,0,0,58.610172
+4,4,Texas,fbs,SEC,79.561766,11,3,0,67.646329
+5,5,Wake Forest,fbs,ACC,78.203258,12,1,0,50.993189
+6,6,Alabama,fbs,SEC,77.432757,10,3,0,60.237118
+7,7,LSU,fbs,SEC,76.043102,7,5,0,62.459411
+8,8,Ole Miss,fbs,SEC,75.420024,8,4,0,62.102848
+9,9,Tennessee,fbs,SEC,74.918495,10,3,0,60.204779
+10,10,Miami,fbs,ACC,74.707208,12,2,0,55.706951
+11,11,Iowa,fbs,Big Ten,74.583105,11,2,0,56.54801
+12,12,Ohio State,fbs,Big Ten,73.149762,8,4,0,59.974417
+13,13,Texas Tech,fbs,Big 12,73.040472,11,3,0,58.733973
+14,14,BYU,fbs,Big 12,73.003297,11,2,0,58.335407
+15,15,Oregon,fbs,Big Ten,70.903328,8,4,0,59.943565
+16,16,Arizona,fbs,Big 12,70.478335,9,3,0,55.348296
+17,17,Indiana,fbs,Big Ten,69.808537,11,3,0,55.164252
+18,18,USC,fbs,Big Ten,69.521525,9,3,0,58.522207
+19,19,Auburn,fbs,SEC,68.128776,8,4,0,62.393769
+20,20,Missouri,fbs,SEC,68.046734,7,5,0,61.15554
+21,21,Florida,fbs,SEC,67.63568,8,4,0,62.805551
+22,22,Houston,fbs,Big 12,67.551914,9,3,0,57.227276
+23,23,Louisville,fbs,ACC,67.192226,8,4,0,54.616429
+24,24,Oklahoma,fbs,SEC,66.637316,8,4,0,63.314944
+25,25,Nebraska,fbs,Big Ten,66.585589,7,5,0,56.171516
+26,26,Northwestern,fbs,Big Ten,66.151683,7,5,0,57.986983
+27,27,Oklahoma State,fbs,Big 12,65.772994,8,4,0,55.41065
+28,28,UCLA,fbs,Big Ten,65.646197,10,3,0,55.596999
+29,29,Kentucky,fbs,SEC,65.347837,8,4,0,63.551866
+30,30,Wisconsin,fbs,Big Ten,65.288097,8,4,0,55.424332
+31,31,Baylor,fbs,Big 12,64.471751,6,6,0,57.923088
+32,32,Boise State,fbs,Pac-12,64.194008,11,3,0,53.286903
+33,33,Texas State,fbs,Pac-12,63.513445,8,5,0,53.015994
+34,34,Oregon State,fbs,Pac-12,62.310699,7,5,0,51.912873
+35,35,North Carolina,fbs,ACC,60.860709,6,6,0,57.523618
+36,36,Washington,fbs,Big Ten,60.685286,8,4,0,57.021889
+37,37,Duke,fbs,ACC,60.58794,7,5,0,51.630755
+38,38,Penn State,fbs,Big Ten,60.300306,7,5,0,52.19631
+39,39,South Carolina,fbs,SEC,60.079501,6,6,0,59.574987
+40,40,Texas A&M,fbs,SEC,58.834669,4,8,0,60.793847
+41,41,Illinois,fbs,Big Ten,58.192346,6,6,0,58.670161
+42,42,Iowa State,fbs,Big 12,58.033003,6,6,0,58.318302
+43,43,New Mexico,fbs,Mountain West,57.867723,11,2,0,40.583707
+44,44,Mississippi State,fbs,SEC,57.658947,5,7,0,61.776357
+45,45,Arkansas,fbs,SEC,57.453666,4,8,0,66.221894
+46,46,TCU,fbs,Big 12,57.221064,5,7,0,57.448466
+47,47,Virginia,fbs,ACC,57.214577,7,5,0,50.775373
+48,48,Georgia Southern,fbs,Sun Belt,57.189827,9,4,0,44.926796
+49,49,Kansas,fbs,Big 12,57.186944,4,8,0,55.723047
+50,50,SMU,fbs,ACC,57.094655,7,5,0,53.012517
+51,51,James Madison,fbs,Sun Belt,56.760187,9,3,0,39.899558
+52,52,Clemson,fbs,ACC,56.638231,8,4,0,53.713717
+53,53,Liberty,fbs,Conference USA,56.625661,11,2,0,37.852956
+54,54,Colorado,fbs,Big 12,55.75988,5,7,0,58.895799
+55,55,UTSA,fbs,American Athletic,55.009764,11,2,0,48.62856
+56,56,Michigan,fbs,Big Ten,55.001761,6,6,0,58.321246
+57,57,North Texas,fbs,American Athletic,54.724773,9,5,0,46.642588
+58,58,Louisiana Tech,fbs,Sun Belt,54.134653,9,4,0,43.335471
+59,59,UCF,fbs,Big 12,54.013317,6,6,0,53.85245
+60,60,Fresno State,fbs,Pac-12,53.863451,7,6,0,49.362733
+61,1,South Dakota State,fcs,MVFC,53.835459,11,2,0,30.572108
+62,61,Tulsa,fbs,American Athletic,53.478461,8,5,0,44.060785
+63,62,Cincinnati,fbs,Big 12,53.470882,6,7,0,59.807222
+64,63,North Dakota State,fbs,Mountain West,53.228006,10,3,0,38.944726
+65,64,Vanderbilt,fbs,SEC,53.133823,4,8,0,63.62095
+66,65,Florida State,fbs,ACC,52.979145,5,7,0,54.896093
+67,2,Stephen F. Austin,fcs,Southland,52.931698,12,1,0,24.47456
+68,66,Michigan State,fbs,Big Ten,52.728373,4,8,0,59.904877
+69,67,West Virginia,fbs,Big 12,52.359546,5,7,0,58.358887
+70,68,Louisiana,fbs,Sun Belt,52.261762,9,3,0,41.447541
+71,69,Arizona State,fbs,Big 12,52.19334,6,6,0,55.652689
+72,70,UConn,fbs,FBS Independents,52.182325,8,5,0,42.285538
+73,3,Montana State,fcs,Big Sky,51.739244,12,1,0,30.676776
+74,71,Memphis,fbs,American Athletic,51.684723,8,4,0,41.734462
+75,72,Toledo,fbs,Mid-American,50.761659,11,2,0,37.683208
+76,73,Minnesota,fbs,Big Ten,50.710519,6,6,0,56.070701
+77,74,Virginia Tech,fbs,ACC,50.564171,6,6,0,45.898421
+78,75,Syracuse,fbs,ACC,50.562885,5,7,0,52.465783
+79,76,Purdue,fbs,Big Ten,50.423782,3,9,0,61.230439
+80,77,Utah State,fbs,Pac-12,50.161686,5,7,0,54.764067
+81,78,Jacksonville State,fbs,Conference USA,50.027959,10,3,0,40.535588
+82,4,Youngstown State,fcs,MVFC,50.017168,9,3,0,34.686805
+83,79,NC State,fbs,ACC,49.919289,5,7,0,52.127364
+84,80,Air Force,fbs,Mountain West,49.912623,9,3,0,41.679267
+85,81,Pittsburgh,fbs,ACC,49.875972,6,6,0,48.865274
+86,82,Maryland,fbs,Big Ten,49.28034,4,8,0,54.1229
+87,83,Kansas State,fbs,Big 12,49.269126,4,8,0,52.892298
+88,84,Army,fbs,American Athletic,48.569074,7,5,0,44.011053
+89,85,Stanford,fbs,ACC,48.456038,7,5,0,54.670459
+90,86,Florida Atlantic,fbs,American Athletic,48.437958,8,5,0,43.673547
+91,87,San Diego State,fbs,Pac-12,47.806633,6,7,0,52.58593
+92,88,UNLV,fbs,Mountain West,47.546292,8,4,0,43.261446
+93,5,South Dakota,fcs,MVFC,47.109042,10,3,0,35.947055
+94,89,Navy,fbs,American Athletic,46.309176,5,7,0,47.434656
+95,90,Western Michigan,fbs,Mid-American,45.916338,8,5,0,41.612249
+96,91,Miami (OH),fbs,Mid-American,45.910844,8,4,0,38.612199
+97,92,Washington State,fbs,Pac-12,45.21936,3,9,0,52.486108
+98,93,South Florida,fbs,American Athletic,44.751592,7,5,0,39.664741
+99,94,Boston College,fbs,ACC,44.240512,5,7,0,52.298266
+100,6,North Dakota,fcs,MVFC,44.208622,9,5,0,34.715483
+101,95,Georgia Tech,fbs,ACC,43.927168,3,9,0,59.386725
+102,96,Ohio,fbs,Mid-American,43.887052,8,4,0,37.01215
+103,97,Rutgers,fbs,Big Ten,43.679481,3,9,0,53.521654
+104,98,Georgia State,fbs,Sun Belt,43.32797,5,7,0,40.971892
+105,99,Kennesaw State,fbs,Conference USA,43.162884,6,7,0,41.922494
+106,100,South Alabama,fbs,Sun Belt,42.650919,7,6,0,42.447822
+107,101,UAB,fbs,American Athletic,42.648684,6,6,0,43.396914
+108,7,Lamar,fcs,Southland,42.483487,10,3,0,29.770777
+109,8,Tarleton State,fcs,UAC,42.093247,13,0,0,24.588988
+110,102,Nevada,fbs,Mountain West,42.082778,5,7,0,43.912433
+111,103,Buffalo,fbs,Mid-American,41.82702,9,5,0,39.241339
+112,104,App State,fbs,Sun Belt,41.557838,8,5,0,38.540978
+113,105,East Carolina,fbs,American Athletic,41.535151,7,5,0,41.709561
+114,106,Wyoming,fbs,Mountain West,41.349037,7,5,0,40.859976
+115,107,Delaware,fbs,Conference USA,41.33841,6,6,0,40.764993
+116,108,Tulane,fbs,American Athletic,41.085307,6,6,0,46.553889
+117,9,Northern Arizona,fcs,Big Sky,41.044279,10,4,0,33.706553
+118,109,California,fbs,ACC,41.012967,4,8,0,51.260712
+119,10,Illinois State,fcs,MVFC,40.69834,8,5,0,30.823904
+120,11,Incarnate Word,fcs,Southland,40.197993,8,5,0,26.506136
+121,110,Colorado State,fbs,Pac-12,40.07977,3,9,0,54.350752
+122,12,Austin Peay,fcs,UAC,39.664527,10,4,0,26.944003
+123,1,Harding,ii,Great American,39.512592,14,0,0,9.060699
+124,111,Middle Tennessee,fbs,Conference USA,39.262007,7,6,0,40.159423
+125,13,Tennessee Tech,fcs,Southern,38.839785,10,4,0,27.993827
+126,112,Coastal Carolina,fbs,Sun Belt,38.659796,4,8,0,43.310276
+127,113,Florida International,fbs,Conference USA,37.929798,5,7,0,39.4143
+128,14,Idaho State,fcs,Big Sky,37.8957,7,6,0,30.489957
+129,15,Montana,fcs,Big Sky,37.86859,9,5,0,32.717757
+130,114,Arkansas State,fbs,Sun Belt,37.841841,5,7,0,40.85575
+131,16,Mercer,fcs,Southern,37.67099,11,2,0,25.753082
+132,115,San José State,fbs,Mountain West,37.399942,5,8,0,42.902928
+133,116,Central Michigan,fbs,Mid-American,37.305578,6,6,0,40.474059
+134,117,Marshall,fbs,Sun Belt,37.030401,7,5,0,41.417198
+135,118,Troy,fbs,Sun Belt,36.922763,4,8,0,43.395953
+136,2,Ferris State,ii,GLIAC,36.914773,14,0,0,5.43205
+137,119,Temple,fbs,American Athletic,36.755829,3,9,0,43.410604
+138,120,Missouri State,fbs,Conference USA,36.468499,4,8,0,41.204681
+139,17,Idaho,fcs,Big Sky,36.211547,5,7,0,37.132477
+140,121,Rice,fbs,American Athletic,36.02363,2,10,0,48.803417
+141,18,Abilene Christian,fcs,UAC,35.989116,6,6,0,37.013713
+142,19,Weber State,fcs,Big Sky,35.722693,9,5,0,32.106031
+143,122,Hawai'i,fbs,Mountain West,35.573652,4,8,0,40.412068
+144,3,Slippery Rock,ii,Pennsylvania State Athletic,35.552297,14,0,0,7.233212
+145,20,Harvard,fcs,Ivy,35.308209,9,3,0,23.080194
+146,123,Massachusetts,fbs,Mid-American,35.158133,6,6,0,33.682684
+147,4,Northwest Missouri State,ii,Mid America,35.054434,10,2,0,15.757407
+148,124,Western Kentucky,fbs,Conference USA,34.820885,4,8,0,44.472304
+149,125,Bowling Green,fbs,Mid-American,32.951965,3,9,0,42.638638
+150,126,Eastern Michigan,fbs,Mid-American,32.932221,5,7,0,38.453274
+151,127,Southern Miss,fbs,Sun Belt,32.832497,4,8,0,42.719899
+152,21,North Alabama,fcs,UAC,32.74016,7,5,0,29.823824
+153,22,Chattanooga,fcs,Southern,32.419218,7,5,0,27.71158
+154,23,Western Illinois,fcs,OVC,32.255255,8,5,0,24.203042
+155,128,Ball State,fbs,Mid-American,32.192702,3,9,0,42.043826
+156,24,Southern Utah,fcs,Big Sky,31.583642,6,6,0,27.606152
+157,25,Southern Illinois,fcs,MVFC,31.353154,5,7,0,36.699716
+158,129,Old Dominion,fbs,Sun Belt,31.252004,3,9,0,43.299693
+159,26,East Tennessee State,fcs,Southern,31.150817,7,5,0,24.703245
+160,130,New Mexico State,fbs,Conference USA,30.34582,3,9,0,39.90882
+161,27,Lehigh,fcs,Patriot,29.298027,11,3,0,18.299814
+162,28,Western Carolina,fcs,Southern,29.249947,7,5,0,27.663506
+163,131,Charlotte,fbs,American Athletic,29.064171,1,11,0,46.067073
+164,132,Sam Houston,fbs,Conference USA,28.824651,1,11,0,41.901647
+165,5,Kutztown,ii,Pennsylvania State Athletic,28.402085,12,2,0,4.788146
+166,29,Southeast Missouri State,fcs,OVC,28.281055,7,5,0,25.503854
+167,133,Northern Illinois,fbs,Mountain West,28.160929,1,11,0,46.830981
+168,134,Kent State,fbs,Mid-American,27.910316,3,9,0,40.169503
+169,30,Northern Iowa,fcs,MVFC,27.822882,4,7,0,36.959481
+170,31,SE Louisiana,fcs,Southland,27.774092,6,6,0,28.356317
+171,6,Minnesota State,ii,Northern Sun,27.435055,9,3,0,7.184393
+172,32,Campbell,fcs,Coastal Athletic,27.360747,8,4,0,21.445319
+173,135,UL Monroe,fbs,Sun Belt,27.282187,2,10,0,42.646029
+174,33,UAlbany,fcs,Coastal Athletic,27.267461,8,5,0,20.141918
+175,34,West Florida,fcs,UAC,26.865315,5,5,0,27.13465
+176,35,UT Rio Grande Valley,fcs,Southland,26.831944,6,6,0,27.06462
+177,36,Yale,fcs,Ivy,26.584,6,4,0,20.332343
+178,37,Monmouth,fcs,Coastal Athletic,26.486601,9,4,0,21.669353
+179,38,Central Arkansas,fcs,UAC,26.456192,5,7,0,29.735551
+180,39,UC Davis,fcs,Big Sky,26.225055,8,4,0,25.520826
+181,136,Akron,fbs,Mid-American,26.140196,2,10,0,41.613742
+182,137,UTEP,fbs,Mountain West,25.791696,1,11,0,44.320747
+183,40,Central Connecticut,fcs,NEC,25.3752,6,5,0,18.812281
+184,41,Northern Colorado,fcs,Big Sky,25.271177,3,9,0,32.391777
+185,42,Furman,fcs,Southern,24.973079,4,8,0,26.371426
+186,43,Brown,fcs,Ivy,24.82416,6,4,0,20.544315
+187,44,Prairie View A&M,fcs,SWAC,24.810392,9,5,0,22.830361
+188,7,Michigan Tech,ii,GLIAC,24.218322,11,3,0,12.258846
+189,45,South Carolina State,fcs,MEAC,24.141416,10,3,0,9.60762
+190,46,Bryant,fcs,Coastal Athletic,24.023534,8,4,0,18.778631
+191,47,McNeese,fcs,Southland,23.983106,5,7,0,28.99974
+192,48,Eastern Kentucky,fcs,UAC,23.87914,4,8,0,31.972188
+193,49,Dartmouth,fcs,Ivy,23.6322,5,5,0,22.824249
+194,50,Wofford,fcs,Southern,23.598645,5,7,0,27.675512
+195,8,CSU Pueblo,ii,Rocky Mountain,23.500841,13,1,0,5.713917
+196,9,Grand Valley State,ii,GLIAC,23.476815,9,4,0,3.571749
+197,51,Eastern Washington,fcs,Big Sky,23.316562,3,9,0,34.398893
+198,52,Houston Christian,fcs,Southland,23.234025,5,7,0,25.735504
+199,53,Samford,fcs,Southern,23.191491,4,8,0,32.487886
+200,54,Princeton,fcs,Ivy,22.923134,6,4,0,21.63367
+201,55,Cornell,fcs,Ivy,22.815098,4,6,0,21.968494
+202,56,Villanova,fcs,Patriot,22.750172,7,5,0,17.27486
+203,57,Arkansas-Pine Bluff,fcs,SWAC,22.673884,7,4,0,13.853867
+204,10,East Stroudsburg,ii,Pennsylvania State Athletic,22.521448,10,3,0,8.32982
+205,58,Alabama A&M,fcs,SWAC,22.472033,9,4,0,7.571229
+206,59,Colgate,fcs,Patriot,22.435147,7,5,0,17.793587
+207,60,Gardner-Webb,fcs,OVC,22.294837,3,9,0,26.628676
+208,11,Central Missouri,ii,Mid America,22.158117,8,4,0,14.72841
+209,12,Ouachita Baptist,ii,Great American,22.091028,9,3,0,8.275304
+210,61,Jackson State,fcs,SWAC,22.076958,8,3,0,7.33348
+211,62,Portland State,fcs,Big Sky,21.693257,3,9,0,37.499573
+212,63,Butler,fcs,Pioneer,21.584989,10,2,0,7.761138
+213,13,Washburn,ii,Mid America,21.466859,8,3,1,16.572279
+214,14,Emporia State,ii,Mid America,21.457967,8,3,0,15.378418
+215,64,Eastern Illinois,fcs,OVC,21.16051,4,8,0,28.070159
+216,65,Murray State,fcs,MVFC,21.138465,3,9,0,37.309234
+217,15,Augustana (SD),ii,Northern Sun,20.978983,9,3,0,9.037648
+218,138,Sacramento State,fbs,Mid-American,20.523216,2,10,0,35.413328
+219,66,UT Martin,fcs,OVC,20.512419,6,6,0,26.252346
+220,16,Western Colorado,ii,Rocky Mountain,20.392854,10,2,0,-0.299187
+221,67,Cal Poly,fcs,Big Sky,19.908134,4,8,0,30.235266
+222,17,Carson Newman,ii,South Atlantic,19.906381,11,3,0,5.94064
+223,68,Duquesne,fcs,NEC,19.664228,6,5,0,18.025386
+224,18,Findlay,ii,Great Midwest Athletic,19.400507,11,2,0,2.085417
+225,19,Valdosta State,ii,Gulf South,19.350648,9,2,0,-0.235188
+226,69,St. Thomas (MN),fcs,Pioneer,19.261173,9,3,0,8.236863
+227,70,Dayton,fcs,Pioneer,19.193012,10,2,0,4.473538
+228,71,Indiana State,fcs,MVFC,19.036405,2,10,0,35.290225
+229,20,Central Washington,ii,Lone Star,18.850622,10,3,0,4.006569
+230,72,Lindenwood,fcs,OVC,18.420384,5,6,0,21.329981
+231,73,East Texas A&M,fcs,Southland,18.35216,3,9,0,30.248693
+232,74,Pennsylvania,fcs,Ivy,18.31966,5,5,0,20.414736
+233,75,Stony Brook,fcs,Coastal Athletic,18.273864,6,6,0,17.004246
+234,21,Wayne State (NE),ii,Northern Sun,17.960634,8,3,0,5.157245
+235,76,Southern,fcs,SWAC,17.904571,7,5,0,16.517542
+236,1,Georgetown College Kentucky,unknown,Independent,17.834989,0,1,0,21.584989
+237,77,Utah Tech,fcs,Big Sky,17.208226,1,11,0,35.439302
+238,78,Rhode Island,fcs,Coastal Athletic,17.096752,5,7,0,19.215489
+239,22,Central Oklahoma,ii,Mid America,16.862761,5,6,0,14.448447
+240,23,Henderson State,ii,Great American,16.755783,8,3,0,6.32586
+241,24,Davenport,ii,GLIAC,16.726164,8,3,0,4.615956
+242,79,Holy Cross,fcs,Patriot,16.720615,7,5,0,19.300978
+243,80,Charleston Southern,fcs,OVC,16.049986,4,8,0,22.963166
+244,81,Towson,fcs,Coastal Athletic,15.898938,4,8,0,20.554241
+245,82,Grambling,fcs,SWAC,15.692008,5,6,0,15.377234
+246,25,Northeastern State,ii,Independent DII,15.626815,7,3,0,6.135896
+247,1,Wisconsin Platteville,iii,Wisconsin,15.409393,11,1,0,-10.37665
+248,83,The Citadel,fcs,Southern,15.343148,3,9,0,28.589508
+249,26,Hillsdale,ii,Great Midwest Athletic,15.266252,8,3,0,-6.149807
+250,27,Southeastern Oklahoma State,ii,Great American,14.97599,8,4,0,7.79353
+251,28,Saginaw Valley State,ii,GLIAC,14.549106,6,5,0,5.561264
+252,29,California (PA),ii,Pennsylvania State Athletic,14.428958,9,4,0,6.384807
+253,30,Minnesota Duluth,ii,Northern Sun,14.295468,7,4,0,7.675003
+254,84,Elon,fcs,Coastal Athletic,14.2321,6,6,0,11.591864
+255,2,Eastern Oregon,unknown,Independent,14.000515,1,0,0,-19.749485
+256,31,Fort Hays,ii,Mid America,13.982976,4,7,0,15.749576
+257,85,Sacred Heart,fcs,Coastal Athletic,13.885979,5,6,0,15.28846
+258,86,Norfolk State,fcs,MEAC,13.821501,5,7,0,7.909422
+259,87,North Carolina A&T,fcs,Coastal Athletic,13.771918,5,7,0,16.635009
+260,32,Newberry,ii,South Atlantic,13.767588,10,3,0,1.609331
+261,88,Richmond,fcs,Patriot,13.766968,7,5,0,17.487474
+262,89,Tennessee State,fcs,OVC,13.608786,4,8,0,25.699617
+263,33,Northwood,ii,Great Midwest Athletic,13.600153,11,1,0,-1.465334
+264,34,Northern State,ii,Northern Sun,13.58161,8,3,0,6.026883
+265,35,Midwestern State,ii,Lone Star,13.393788,9,3,0,1.185343
+266,36,Shepherd,ii,Pennsylvania State Athletic,12.843875,8,3,0,2.820664
+267,90,Alabama State,fcs,SWAC,12.764496,7,5,0,8.484097
+268,37,Winona State,ii,Northern Sun,12.655992,5,6,0,6.137048
+269,38,Bemidji State,ii,Northern Sun,12.461473,6,5,0,5.702708
+270,91,North Carolina Central,fcs,MEAC,12.336478,6,6,0,13.800412
+271,92,Fordham,fcs,Patriot,12.177865,4,8,0,19.876092
+272,93,Alcorn State,fcs,SWAC,12.13606,6,6,0,10.680505
+273,94,Robert Morris,fcs,NEC,12.057332,6,6,0,13.897341
+274,95,San Diego,fcs,Pioneer,11.938147,6,5,0,12.182119
+275,96,Long Island University,fcs,NEC,11.899144,5,8,0,24.143709
+276,39,Colorado School of Mines,ii,Rocky Mountain,11.545948,7,3,1,1.330259
+277,97,Merrimack,fcs,FCS Independents,11.528201,5,7,0,24.561538
+278,98,Delaware State,fcs,MEAC,11.458319,6,6,0,13.899374
+279,99,Stonehill,fcs,NEC,11.204599,4,8,0,17.621437
+280,40,Southwestern Oklahoma State,ii,Great American,11.016727,5,5,0,8.377339
+281,100,Nicholls,fcs,Southland,10.734556,4,8,0,26.827588
+282,101,Lafayette,fcs,Patriot,10.63895,4,7,0,17.484848
+283,41,UNC Pembroke,ii,Carolinas,10.589872,12,2,0,-3.612249
+284,102,Morgan State,fcs,MEAC,10.427826,6,6,0,13.542685
+285,103,New Hampshire,fcs,Coastal Athletic,10.327059,5,7,0,20.559781
+286,42,Minnesota St Moorhead,ii,Northern Sun,10.316463,7,4,0,5.059669
+287,43,Lenoir Rhyne,ii,South Atlantic,10.275564,6,5,0,6.228104
+288,104,Columbia,fcs,Ivy,10.155403,5,5,0,19.756065
+289,44,Wingate,ii,South Atlantic,10.137832,6,5,0,6.30699
+290,105,West Georgia,fcs,UAC,10.127786,1,11,0,29.209457
+291,45,Pittsburg State,ii,Mid America,9.966036,4,7,0,17.143941
+292,2,Wisconsin Whitewater,iii,Wisconsin,9.742712,12,0,0,-16.565611
+293,46,Missouri Southern State,ii,Mid America,9.679314,4,7,0,14.592777
+294,47,Missouri Western,ii,Mid America,9.177308,3,8,0,14.235951
+295,48,Western Oregon,ii,Lone Star,9.114363,7,4,0,-5.362239
+296,49,Virginia Union,ii,CIAA,8.647453,10,2,0,-9.12117
+297,50,Truman State,ii,Great Lakes,8.403185,7,5,0,-0.489782
+298,106,Howard,fcs,MEAC,8.194991,5,7,0,18.386747
+299,51,Emory & Henry,ii,South Atlantic,8.048165,5,6,0,5.68903
+300,3,Baldwin Wallace,iii,Ohio,7.47195,12,0,0,-22.868228
+301,107,Valparaiso,fcs,Pioneer,7.434222,5,6,0,6.699893
+302,52,East Central,ii,Great American,7.411215,7,4,0,7.175366
+303,53,Chadron State,ii,Rocky Mountain,7.23469,6,6,0,1.553169
+304,108,Mercyhurst,fcs,NEC,7.187448,2,10,0,20.200914
+305,109,Maine,fcs,Coastal Athletic,7.098808,1,10,0,22.492647
+306,54,Benedict,ii,SIAC,6.427282,10,2,0,-6.107445
+307,110,Marist,fcs,Pioneer,6.310243,6,6,0,3.682804
+308,55,Ashland,ii,Great Midwest Athletic,6.308688,4,7,0,0.70262
+309,56,Anderson (SC),ii,South Atlantic,6.235632,5,6,0,7.963474
+310,111,Georgetown,fcs,Patriot,6.204998,3,7,0,15.665585
+311,112,William & Mary,fcs,Patriot,6.124417,4,8,0,18.232302
+312,57,Kentucky State,ii,SIAC,6.058787,8,4,0,-3.302258
+313,113,Florida A&M,fcs,SWAC,5.911153,4,8,0,17.718583
+314,58,Indianapolis,ii,Great Lakes,5.881711,7,4,0,-7.257467
+315,59,Bloomsburg,ii,Pennsylvania State Athletic,5.739963,7,4,0,2.736997
+316,60,Tiffin,ii,Great Midwest Athletic,5.544518,6,5,0,-0.843677
+317,61,Minot State,ii,Northern Sun,5.529761,4,7,0,6.458414
+318,62,North Greenville,ii,Carolinas,5.322619,8,3,0,-5.879011
+319,63,Mars Hill,ii,South Atlantic,4.797658,5,5,0,4.339499
+320,64,UT Permian Basin,ii,Lone Star,4.764795,6,5,0,0.719399
+321,65,Assumption,ii,Northeast 10,4.642264,8,3,0,-4.915773
+322,66,Sioux Falls,ii,Northern Sun,4.602133,7,4,0,3.658298
+323,114,New Haven,fcs,NEC,4.585161,3,9,0,18.913127
+324,3,Northwestern (IA),unknown,Independent,4.505255,0,1,0,32.255255
+325,67,Central State,ii,SIAC,4.50381,6,5,0,-2.949768
+326,4,Louisiana Christian,unknown,Independent,4.379072,1,1,0,8.379072
+327,68,Colorado Mesa,ii,Rocky Mountain,4.25191,7,4,0,-0.507734
+328,69,Arkansas Tech,ii,Great American,3.629368,4,7,0,7.51917
+329,115,Wagner,fcs,NEC,3.406979,4,8,0,17.479934
+330,70,Johnson C. Smith,ii,CIAA,3.288536,8,3,0,-11.057027
+331,4,SUNY Cortland,iii,Empire 8,3.231088,12,0,0,-21.929049
+332,71,Catawba,ii,South Atlantic,3.119976,5,6,0,4.861772
+333,5,Linfield,iii,Northwest,2.967119,10,1,0,-28.492953
+334,72,Clarion,ii,Pennsylvania State Athletic,2.897548,6,5,0,2.428519
+335,6,Saint John's (MN),iii,Minnesota,2.879441,12,0,0,-29.658601
+336,73,Angelo State,ii,Lone Star,2.854988,5,6,0,0.158206
+337,7,Wisconsin River Falls,iii,Wisconsin,2.510878,8,3,0,-12.032573
+338,116,Texas Southern,fcs,SWAC,2.324504,3,8,0,18.56498
+339,8,Calvin,iii,Michigan,2.045695,10,1,0,-26.497962
+340,9,North Central College,iii,CCIW,1.99089,9,2,0,-21.414166
+341,74,West Chester,ii,Pennsylvania State Athletic,1.927263,5,6,0,-0.035785
+342,10,Wheaton (IL),iii,CCIW,1.882494,12,0,0,-24.383515
+343,117,Bethune-Cookman,fcs,SWAC,1.831278,5,7,0,11.463112
+344,75,Bentley,ii,Northeast 10,1.740185,7,3,0,-11.952824
+345,76,Texas A&M-Kingsville,ii,Lone Star,1.667211,6,5,0,1.650523
+346,77,Gannon,ii,Pennsylvania State Athletic,1.576482,2,9,0,7.796691
+347,78,Virginia State,ii,CIAA,1.308322,7,4,0,-10.485652
+348,118,Drake,fcs,Pioneer,1.257969,3,8,0,11.870078
+349,79,IU Pennsylvania,ii,Pennsylvania State Athletic,1.074589,6,5,0,6.07597
+350,80,Nebraska Kearney,ii,Mid America,1.066711,2,9,0,16.818281
+351,11,Hardin Simmons,iii,American Southwest,0.864555,9,2,0,-16.510677
+352,81,West Alabama,ii,Gulf South,0.762128,6,5,0,1.068218
+353,82,Tusculum,ii,South Atlantic,0.6951,4,7,0,5.99392
+354,83,West Liberty,ii,Mountain East,0.486968,8,3,0,-9.669586
+355,119,Bucknell,fcs,Patriot,0.412141,1,11,0,17.116181
+356,12,John Carroll,iii,Ohio,0.276474,9,2,0,-25.885458
+357,84,Lock Haven,ii,Pennsylvania State Athletic,0.155064,6,5,0,3.154516
+358,120,Presbyterian,fcs,Pioneer,0.064136,4,7,0,9.398695
+359,5,Warner,unknown,Independent,-0.340278,1,1,0,0.272834
+360,85,Edward Waters,ii,SIAC,-0.363961,7,5,0,-3.559834
+361,86,Delta State,ii,Gulf South,-0.450277,5,4,0,2.11912
+362,87,West Texas,ii,Lone Star,-0.50058,4,7,0,1.326334
+363,6,Keiser (Fl),unknown,Independent,-0.514368,0,1,0,6.235632
+364,88,Fayetteville State,ii,CIAA,-0.601857,8,4,0,-4.422816
+365,13,Washington St. Louis,iii,North Coast,-0.712659,10,1,0,-28.578404
+366,14,Mary Hardin Baylor,iii,American Southwest,-0.714828,9,2,0,-21.340448
+367,89,Albany State,ii,SIAC,-0.888891,6,5,0,-10.163607
+368,90,Seton Hill,ii,Pennsylvania State Athletic,-0.952447,4,7,0,6.797067
+369,121,Northwestern State,fcs,Southland,-1.146427,0,12,0,30.06329
+370,15,Mount Union,iii,Ohio,-1.232628,7,3,0,-20.325271
+371,91,Southern Arkansas,ii,Great American,-1.42276,3,8,0,7.978454
+372,92,Arkansas Monticello,ii,Great American,-1.801674,3,8,0,8.012901
+373,93,Walsh,ii,Great Midwest Athletic,-2.151359,6,5,0,-1.567379
+374,16,Wisconsin Stout,iii,Wisconsin,-2.497864,6,4,0,-8.144172
+375,17,Utica,iii,Empire 8,-2.601191,10,2,0,-17.856935
+376,94,South Dakota Mines,ii,Rocky Mountain,-2.698952,5,6,0,-1.019442
+377,95,Oklahoma Baptist,ii,Great American,-2.874565,4,7,0,8.110437
+378,18,Hope,iii,Michigan,-2.892066,9,2,0,-20.95638
+379,122,VMI,fcs,Southern,-2.918623,0,12,0,25.213226
+380,19,Endicott,iii,Commonwealth Coast,-3.209273,12,0,0,-35.840283
+381,96,Shippensburg,ii,Pennsylvania State Athletic,-3.272388,4,7,0,1.740088
+382,97,Pace,ii,Northeast 10,-3.609201,6,4,0,-8.695408
+383,20,Washington & Jefferson,iii,Presidents',-3.620816,9,2,0,-38.756797
+384,98,Black Hills State,ii,Rocky Mountain,-4.028089,5,6,0,-1.140935
+385,99,Upper Iowa,ii,Great Lakes,-4.066414,6,5,0,-6.003407
+386,21,Bethel (MN),iii,Minnesota,-4.089793,8,2,0,-31.914905
+387,22,Susquehanna,iii,Landmark Conference,-4.098637,10,2,0,-29.808948
+388,100,Frostburg State,ii,Mountain East,-4.430659,4,7,0,-4.533077
+389,101,Edinboro,ii,Pennsylvania State Athletic,-4.629671,4,7,0,4.871925
+390,123,Morehead State,fcs,Pioneer,-4.642975,3,9,0,5.23141
+391,23,Wartburg,iii,American Rivers,-4.856042,10,3,0,-26.020658
+392,24,DePauw,iii,North Coast,-4.871294,10,2,0,-22.07569
+393,102,Concord,ii,Mountain East,-5.500181,8,3,0,-11.938789
+394,103,Ohio Dominican,ii,Great Midwest Athletic,-5.536151,5,6,0,-1.29549
+395,104,Franklin Pierce,ii,Northeast 10,-5.582119,6,4,0,-9.990784
+396,105,Concordia St. Paul,ii,Northern Sun,-5.995347,4,7,0,3.899534
+397,124,Hampton,fcs,Coastal Athletic,-6.058782,1,11,0,15.625795
+398,25,Brockport,iii,Empire 8,-6.068167,8,3,0,-25.632323
+399,106,Charleston (WV),ii,Mountain East,-6.212558,6,6,0,1.138573
+400,26,Merchant Marine,iii,NEWMAC,-6.440076,9,2,0,-29.335676
+401,107,Roosevelt,ii,GLIAC,-6.492185,5,6,0,2.898485
+402,27,Wisconsin La Crosse,iii,Wisconsin,-6.574913,4,6,0,-6.041135
+403,108,Fairmont State,ii,Mountain East,-6.750649,4,7,0,-1.840567
+404,109,Chowan,ii,Carolinas,-6.965748,6,5,0,-7.938652
+405,125,Chicago State,fcs,FCS Independents,-7.207643,3,8,0,4.319936
+406,28,Heidelberg,iii,Ohio,-7.28924,8,3,0,-23.24318
+407,29,Wesleyan (CT),iii,NESCAC,-7.376932,8,2,0,-23.037307
+408,110,UVA Wise,ii,South Atlantic,-7.608766,2,9,0,6.371117
+409,7,Thomas,unknown,Independent,-7.843619,0,1,0,19.906381
+410,111,University of Mary,ii,Northern Sun,-8.311649,3,8,0,5.002568
+411,30,Trinity (CT),iii,NESCAC,-8.355096,9,2,0,-21.51481
+412,112,Southern Nazarene,ii,Great American,-8.449882,3,7,0,8.377339
+413,113,West Virginia State,ii,Mountain East,-8.771213,5,6,0,-7.534513
+414,114,Bowie State,ii,CIAA,-8.863876,5,5,0,-4.199825
+415,115,Millersville,ii,Pennsylvania State Athletic,-9.242399,1,10,0,6.773614
+416,116,Wheeling,ii,Mountain East,-9.365603,5,6,0,-8.12982
+417,31,Christopher Newport,iii,New Jersey,-10.036345,10,2,0,-28.481793
+418,117,McKendree,ii,Great Lakes,-10.371851,3,8,0,-2.94498
+419,118,Lake Erie,ii,Great Midwest Athletic,-10.456784,4,7,0,-3.669666
+420,119,Tuskegee,ii,SIAC,-10.483341,5,6,0,-4.437908
+421,32,Wisconsin Eau Claire,iii,Wisconsin,-10.575202,6,4,0,-12.508189
+422,120,Southwest Baptist,ii,Great Lakes,-10.768366,5,6,0,-11.377268
+423,126,Mississippi Valley State,fcs,SWAC,-10.8048,3,9,0,8.952066
+424,121,William Jewell,ii,Great Lakes,-11.107887,7,3,0,-9.910871
+425,33,Springfield,iii,NEWMAC,-11.152772,10,2,0,-24.663198
+426,122,Allen,ii,SIAC,-11.420793,4,6,0,-12.899543
+427,34,Dickinson,iii,Centennial,-11.430979,8,3,0,-22.108649
+428,8,Texas Wesleyan,unknown,Independent,-11.532999,0,2,0,20.422933
+429,127,Stetson,fcs,Pioneer,-11.566719,1,11,0,7.21938
+430,9,Wayland Baptist,unknown,Independent,-11.702888,1,0,0,-31.452888
+431,123,West Virginia Wesleyan,ii,Mountain East,-11.953212,5,6,0,-8.290573
+432,35,Marietta,iii,Ohio,-12.482169,7,3,0,-22.340962
+433,124,American International,ii,Northeast 10,-12.679746,5,6,0,-8.541397
+434,36,Trinity (TX),iii,Southern Athletic,-12.889968,9,2,0,-29.533399
+435,37,Amherst,iii,NESCAC,-13.019284,9,2,0,-22.205611
+436,125,Northern Michigan,ii,GLIAC,-13.128409,2,9,0,11.79504
+437,38,Illinois Wesleyan,iii,CCIW,-13.387724,7,4,0,-23.089078
+438,128,Davidson,fcs,Pioneer,-13.500473,4,8,0,3.016442
+439,126,Morehouse,ii,SIAC,-13.53247,3,7,0,-5.503924
+440,39,Concordia (MN),iii,Minnesota,-13.64296,8,2,0,-36.072221
+441,40,Trine,iii,Michigan,-13.781959,7,3,0,-26.712959
+442,127,Miles,ii,SIAC,-13.930307,5,5,0,-6.16282
+443,10,Reinhardt,unknown,Independent,-13.982412,0,1,0,13.767588
+444,41,Augustana (IL),iii,CCIW,-14.216547,6,4,0,-24.810712
+445,42,Adrian,iii,Michigan,-14.328233,5,5,0,-27.027452
+446,128,Southern Connecticut State,ii,Northeast 10,-14.438391,4,6,0,-11.256137
+447,43,Berry,iii,Southern Athletic,-14.455039,7,3,0,-30.939271
+448,44,Ohio Northern,iii,Ohio,-14.463811,7,4,0,-22.896965
+449,129,Northwestern (OK),ii,Great American,-14.503585,0,11,0,9.16762
+450,45,Franklin & Marshall,iii,Centennial,-14.808568,9,2,0,-31.232907
+451,46,Mount St Joseph,iii,Heartland,-14.838672,8,3,0,-33.451154
+452,130,Thomas More,ii,Great Midwest Athletic,-14.855115,3,8,0,1.288057
+453,47,Carnegie Mellon,iii,Presidents',-14.859521,6,5,0,-25.873839
+454,11,Florida Memorial University,unknown,Independent,-14.913794,1,1,0,-5.892377
+455,131,New Mexico Highlands,ii,Rocky Mountain,-15.017299,4,7,0,-3.441636
+456,12,St. Francis (IL),unknown,Independent,-15.05166,0,1,0,40.69834
+457,48,Montclair State,iii,New Jersey,-15.128934,8,3,0,-26.092628
+458,49,Rensselaer,iii,Liberty League,-15.211504,8,3,0,-31.380583
+459,50,Wisconsin Oshkosh,iii,Wisconsin,-15.299111,3,7,0,-6.61207
+460,51,Lewis & Clark,iii,Northwest,-15.448483,8,1,0,-34.251068
+461,132,Shorter,ii,Carolinas,-15.629712,3,8,0,-10.751618
+462,52,Hampden Sydney,iii,Old Dominion,-15.678715,9,2,0,-32.851665
+463,133,Jamestown,ii,Northern Sun,-15.792716,0,11,0,6.639102
+464,134,Elizabeth City State,ii,CIAA,-15.850688,4,6,0,-11.274988
+465,53,Randolph Macon,iii,Old Dominion,-16.007045,8,3,0,-33.41844
+466,135,Fort Lewis,ii,Rocky Mountain,-16.038539,2,8,0,-2.215242
+467,136,Missouri S&T,ii,Great Lakes,-16.078702,2,8,0,-4.732598
+468,54,Rowan,iii,New Jersey,-16.088113,7,3,0,-29.933946
+469,55,Chapman,iii,So. Cal.,-16.092418,8,2,0,-32.864523
+470,56,Hanover,iii,Heartland,-16.347828,9,3,0,-30.515647
+471,13,Dakota State University,unknown,Independent,-16.778089,0,1,0,-4.028089
+472,57,Ithaca,iii,Liberty League,-16.897235,7,3,0,-34.631488
+473,58,Hobart,iii,Liberty League,-17.089327,8,3,0,-33.631363
+474,59,Wabash,iii,North Coast,-17.231757,5,5,0,-24.794981
+475,60,Gustavus Adolphus,iii,Minnesota,-17.28449,7,3,0,-33.742091
+476,14,Saint Xavier,unknown,Independent,-18.007288,0,1,0,9.742712
+477,137,Ferrum,ii,Carolinas,-18.098286,3,8,0,-7.951718
+478,61,Howard Payne,iii,American Southwest,-18.468735,5,3,0,-28.818394
+479,138,Clark Atlanta,ii,SIAC,-18.804979,3,7,0,-3.404759
+480,139,Glenville State,ii,Mountain East,-18.833264,2,9,0,-3.665451
+481,62,George Fox,iii,Northwest,-18.869192,6,3,0,-32.059458
+482,140,Quincy,ii,Great Lakes,-18.903683,3,8,0,-10.298958
+483,63,Salisbury,iii,New Jersey,-19.279921,8,2,0,-36.036744
+484,64,McMurry,iii,American Southwest,-19.323528,5,4,0,-22.556981
+485,65,Salve Regina,iii,NEWMAC,-19.621619,7,3,0,-34.439437
+486,66,Whitworth,iii,Northwest,-19.749485,6,3,0,-27.183634
+487,67,Denison,iii,North Coast,-19.800389,6,4,0,-23.259453
+488,68,Grove City,iii,Presidents',-20.101197,7,4,0,-31.972032
+489,15,Langston,unknown,Independent,-20.446798,1,0,0,-31.196798
+490,141,Southwest Minnesota State,ii,Northern Sun,-20.507814,1,10,0,9.11345
+491,69,Middlebury,iii,NESCAC,-20.74006,4,5,0,-22.873018
+492,70,Johns Hopkins,iii,Centennial,-20.792479,5,5,0,-21.590052
+493,71,St. John Fisher,iii,Empire 8,-20.873165,8,3,0,-32.157627
+494,142,Livingstone,ii,CIAA,-21.037635,3,7,0,-13.125851
+495,16,Bethel University Tennessee,unknown,Independent,-21.08023,1,0,0,-33.83023
+496,143,Winston-Salem State,ii,CIAA,-21.182482,2,8,0,-8.474535
+497,144,Savannah State,ii,SIAC,-21.567407,2,8,0,-6.297888
+498,72,LaGrange,iii,USA South,-21.648907,8,2,0,-37.652288
+499,73,Centre,iii,Southern Athletic,-21.726613,5,5,0,-31.529575
+500,145,Fort Valley State,ii,SIAC,-21.748972,2,8,0,-9.429696
+501,74,Ursinus,iii,Centennial,-21.853015,9,2,0,-30.126342
+502,75,Tufts,iii,NESCAC,-21.85318,6,3,0,-22.749338
+503,76,Williams,iii,NESCAC,-21.859795,5,4,0,-22.748603
+504,17,Marian (IN),unknown,Independent,-21.868289,0,1,0,5.881711
+505,77,Muhlenberg,iii,Centennial,-21.868571,5,5,0,-25.652082
+506,78,Coe,iii,American Rivers,-22.006298,7,4,0,-32.002237
+507,79,Millsaps,iii,Southern Athletic,-22.221124,7,3,0,-36.908748
+508,80,Eastern,iii,Mid Atlantic,-22.55112,8,3,0,-37.296576
+509,18,University of Rio Grande,unknown,Independent,-22.585772,0,1,0,19.664228
+510,81,Ohio Wesleyan,iii,North Coast,-22.658023,6,4,0,-27.774171
+511,82,Lycoming,iii,Landmark Conference,-22.82733,6,5,0,-28.635178
+512,83,Case Western Reserve,iii,Presidents',-22.886607,8,2,0,-40.836323
+513,19,Oklahoma Panhandle,unknown,Independent,-23.025191,1,1,0,-3.277873
+514,84,Alma,iii,Michigan,-23.146255,3,7,0,-17.597926
+515,20,Valley City State,unknown,Independent,-23.257814,0,1,0,-20.507814
+516,85,Monmouth (IL),iii,Midwest,-23.354214,9,3,0,-40.694219
+517,86,Hamilton,iii,NESCAC,-23.435389,3,6,0,-22.573537
+518,21,Lawrence Tech,unknown,Independent,-23.565778,0,1,0,7.434222
+519,146,Shaw,ii,CIAA,-23.828303,4,6,0,-12.930981
+520,87,Dubuque,iii,American Rivers,-23.996473,7,4,0,-26.609318
+521,22,Rocky Mountain,unknown,Independent,-24.061649,0,1,0,-8.311649
+522,23,Arkansas Baptist,unknown,Independent,-24.064957,0,2,0,17.685043
+523,147,Western New Mexico,ii,Lone Star,-24.107077,3,8,0,-4.930598
+524,88,MIT,iii,NEWMAC,-24.335158,8,2,0,-38.455005
+525,148,Eastern New Mexico,ii,Lone Star,-24.3658,0,11,0,-1.470924
+526,89,Rose Hulman,iii,Heartland,-25.147054,7,3,0,-33.074369
+527,90,Wilkes,iii,Landmark Conference,-25.208447,6,4,0,-32.291902
+528,91,Texas Lutheran,iii,Southern Collegiate Athletic,-25.227337,9,2,0,-42.02793
+529,92,Lake Forest,iii,Midwest,-25.39323,10,1,0,-58.596221
+530,24,Monroe,unknown,Independent,-25.412075,1,6,0,-12.901867
+531,93,Union,iii,Liberty League,-26.455981,5,5,0,-33.262299
+532,25,Lackawanna,unknown,Independent,-27.698034,0,10,0,6.102001
+533,149,Lincoln (PA),ii,CIAA,-27.709583,1,9,0,-9.92563
+534,94,Maryville (TN),iii,USA South,-28.196315,5,5,0,-26.773264
+535,95,Delaware Valley,iii,Mid Atlantic,-28.280633,8,3,0,-40.084631
+536,96,Cal Lutheran,iii,So. Cal.,-28.342732,6,4,0,-40.956194
+537,97,Claremont Mudd Scripps,iii,So. Cal.,-29.001611,9,3,0,-32.981533
+538,98,Capital,iii,Ohio,-29.152642,5,5,0,-26.608619
+539,99,Shenandoah,iii,Old Dominion,-29.409057,6,4,0,-40.592099
+540,100,Central College,iii,American Rivers,-29.475662,6,4,0,-35.833631
+541,101,New England,iii,Commonwealth Coast,-29.658195,5,5,0,-42.485043
+542,150,Erskine,ii,Carolinas,-29.830151,2,7,0,-12.003239
+543,102,Franklin,iii,Heartland,-30.048865,5,5,0,-28.862227
+544,103,East Texas Baptist,iii,American Southwest,-30.245499,3,6,0,-29.93667
+545,104,Millikin,iii,CCIW,-30.819263,4,6,0,-28.188573
+546,151,Saint Anselm,ii,Northeast 10,-30.943606,1,9,0,-7.567003
+547,105,WPI,iii,NEWMAC,-30.949647,5,5,0,-29.451721
+548,106,Benedictine (IL),iii,NACC,-30.962237,9,2,0,-49.494729
+549,107,Huntingdon,iii,USA South,-31.054482,8,3,0,-36.23046
+550,152,Lincoln (MO),ii,Great Lakes,-31.196798,2,8,0,-12.44056
+551,108,Brevard,iii,USA South,-31.314593,8,2,0,-44.854376
+552,109,Western New England,iii,Commonwealth Coast,-31.337179,6,5,0,-39.716133
+553,153,Post,ii,Northeast 10,-31.444303,0,10,0,-7.059667
+554,154,Sul Ross State,ii,Lone Star,-31.452888,2,9,0,-3.961487
+555,155,Wayne State (MI),ii,GLIAC,-31.495879,0,11,0,9.059309
+556,26,Southern Oregon,unknown,Independent,-31.635637,0,1,0,9.114363
+557,110,Wisconsin Stevens Point,iii,Wisconsin,-31.950269,2,8,0,-10.125239
+558,111,Washington and Lee,iii,Old Dominion,-31.970745,7,4,0,-35.282862
+559,27,Elgin,unknown,Independent,-32.273185,0,1,0,23.476815
+560,156,Barton,ii,Carolinas,-32.345156,1,9,0,-11.530805
+561,112,The College of New Jersey,iii,New Jersey,-32.457972,4,6,0,-31.090744
+562,113,Concordia (WI),iii,NACC,-32.629833,10,1,0,-49.108452
+563,114,Aurora,iii,NACC,-32.699276,5,6,0,-40.158464
+564,115,Alfred State,iii,Empire 8,-32.714236,6,5,0,-34.242102
+565,116,Carroll (WI),iii,CCIW,-33.052031,4,6,0,-23.742152
+566,117,Alfred,iii,Empire 8,-33.226909,3,7,0,-23.017039
+567,118,North Park,iii,CCIW,-33.473939,3,7,0,-26.15736
+568,157,Adams State,ii,Rocky Mountain,-33.545785,1,10,0,-2.401509
+569,28,Phoenix,unknown,Independent,-33.788539,0,1,0,-16.038539
+570,158,Lane College,ii,SIAC,-33.83023,1,9,0,-6.975791
+571,159,Bluefield State,ii,CIAA,-33.897728,1,9,0,-10.307964
+572,119,Bridgewater State,iii,MSCAC,-33.914868,8,2,0,-49.441566
+573,29,Point University,unknown,Independent,-34.28788,0,2,0,-2.799461
+574,120,Kean,iii,New Jersey,-34.364129,3,6,0,-34.414578
+575,30,Kentucky Christian,unknown,Independent,-34.384093,1,3,0,-3.142612
+576,121,Wooster,iii,North Coast,-34.582392,3,7,0,-25.619753
+577,122,Westminster (PA),iii,Presidents',-34.786479,5,5,0,-35.565612
+578,123,Allegheny,iii,Presidents',-34.950796,8,3,0,-44.055008
+579,124,UMass Dartmouth,iii,MSCAC,-35.108589,5,4,0,-49.611019
+580,125,Gettysburg,iii,Centennial,-35.410864,3,7,0,-29.312849
+581,126,Pomona Pitzer,iii,So. Cal.,-35.601438,6,4,0,-38.742249
+582,127,Bowdoin,iii,NESCAC,-35.650157,0,9,0,-21.216341
+583,31,UFTL,unknown,Independent,-35.671544,0,2,0,-3.171544
+584,128,Chicago,iii,Midwest,-35.903801,9,2,0,-50.228642
+585,129,Colby,iii,NESCAC,-36.055664,2,7,0,-21.171285
+586,32,Madonna,unknown,Independent,-36.146879,1,0,0,-50.896879
+587,130,Pacific Lutheran,iii,Northwest,-36.206819,3,7,0,-24.731866
+588,131,Albion,iii,Michigan,-36.348686,2,8,0,-18.102675
+589,132,Redlands,iii,So. Cal.,-36.824751,4,6,0,-37.687134
+590,133,Kenyon,iii,North Coast,-37.146262,3,7,0,-25.937737
+591,134,Husson,iii,Commonwealth Coast,-37.177301,5,5,0,-41.730833
+592,33,Roanoke College,unknown,Independent,-37.186148,4,5,0,-43.507222
+593,160,Kentucky Wesleyan,ii,Great Midwest Athletic,-37.634606,0,11,0,-1.670115
+594,34,Virginia Lynchburg,unknown,Independent,-37.720975,0,8,0,-2.002909
+595,35,Simpson (CA),unknown,Independent,-38.038903,1,0,0,-71.788903
+596,135,Stevenson,iii,Mid Atlantic,-38.196396,7,4,0,-40.446314
+597,136,Lebanon Valley,iii,Mid Atlantic,-38.206563,4,6,0,-40.210755
+598,137,Bates,iii,NESCAC,-38.251669,1,8,0,-20.927284
+599,138,Misericordia,iii,Mid Atlantic,-38.280712,7,4,0,-40.090631
+600,36,William Woods,unknown,Independent,-38.518366,0,1,0,-10.768366
+601,37,BLUEFIELD,unknown,Independent,-38.938792,1,2,0,-34.976532
+602,139,Hartwick,iii,Empire 8,-38.963541,3,7,0,-31.702808
+603,140,Hendrix,iii,Southern Athletic,-39.107105,6,4,0,-44.937891
+604,141,Coast Guard,iii,NEWMAC,-39.229979,4,6,0,-34.530927
+605,142,Otterbein,iii,Ohio,-39.373895,3,7,0,-20.566613
+606,143,Southwestern U,iii,Southern Athletic,-39.75366,3,7,0,-30.783578
+607,144,Wittenberg,iii,North Coast,-39.820216,1,9,0,-24.165338
+608,145,Carleton,iii,Minnesota,-39.919995,5,5,0,-27.556703
+609,146,Simpson (IA),iii,American Rivers,-40.077989,4,6,0,-34.975586
+610,147,St. Norbert,iii,NACC,-40.150539,6,5,0,-43.434203
+611,148,Carthage,iii,CCIW,-40.224431,3,7,0,-24.337605
+612,149,Mass Maritime,iii,MSCAC,-41.176675,6,3,0,-55.624948
+613,150,Wilmington (OH),iii,Ohio,-41.277068,2,8,0,-19.591979
+614,38,Webber International,unknown,Independent,-41.316719,0,1,0,-11.566719
+615,151,North Carolina Wesleyan,iii,USA South,-41.916499,4,6,0,-46.470629
+616,152,Bridgewater,iii,Old Dominion,-42.740786,4,6,0,-32.164364
+617,153,Greensboro,iii,USA South,-42.754288,4,6,0,-42.707294
+618,154,Augsburg,iii,Minnesota,-42.998829,3,7,0,-31.418118
+619,155,Western Connecticut State,iii,Landmark Conference,-43.152716,3,6,0,-33.682901
+620,156,Rochester (NY),iii,Liberty League,-43.655575,4,6,0,-35.831562
+621,157,Framingham State,iii,MSCAC,-43.732933,7,2,0,-50.60339
+622,158,Alvernia,iii,Mid Atlantic,-43.738117,5,5,0,-44.393395
+623,159,Macalester,iii,Minnesota,-43.871135,3,7,0,-34.477948
+624,160,Belhaven,iii,USA South,-44.000863,4,6,0,-36.564368
+625,161,Worcester State,iii,MSCAC,-44.454816,5,5,0,-50.557241
+626,162,Olivet,iii,Michigan,-45.250864,3,7,0,-26.058457
+627,163,Albright,iii,Mid Atlantic,-45.706849,4,6,0,-46.543278
+628,164,SUNY Morrisville,iii,Empire 8,-45.787609,1,9,0,-23.569181
+629,39,Nelson (TX),unknown,Independent,-46.218735,0,1,0,-18.468735
+630,165,La Verne,iii,So. Cal.,-46.406159,4,6,0,-46.012516
+631,166,Puget Sound,iii,Northwest,-46.528706,2,7,0,-26.537829
+632,167,Waynesburg,iii,Presidents',-46.70984,4,6,0,-36.36801
+633,40,Schreiner,unknown,Independent,-46.753738,3,7,0,-28.287635
+634,41,Central Methodist,unknown,Independent,-46.946798,0,1,0,-31.196798
+635,168,Kalamazoo,iii,Michigan,-47.020781,3,7,0,-25.825804
+636,169,Saint Vincent,iii,Presidents',-47.085357,5,4,0,-54.106514
+637,170,Catholic,iii,Landmark Conference,-47.406709,2,8,0,-30.690863
+638,171,Geneva,iii,Presidents',-47.431018,4,6,0,-42.367922
+639,172,Luther,iii,Midwest,-47.706315,7,3,0,-53.981277
+640,173,Loras,iii,American Rivers,-47.72961,2,8,0,-36.016909
+641,174,Pacific (OR),iii,Northwest,-48.077389,2,8,0,-30.358457
+642,42,Mayville State,unknown,Independent,-48.148957,1,0,0,-71.898957
+643,175,King's,iii,Mid Atlantic,-48.224755,3,6,0,-41.920088
+644,176,Muskingum,iii,Ohio,-48.467136,0,10,0,-18.268704
+645,177,Concordia Chicago,iii,NACC,-48.536385,6,4,0,-53.392558
+646,178,Northwestern (MN),iii,Upper Midwest,-48.938918,6,5,0,-54.576441
+647,179,Nebraska Wesleyan,iii,American Rivers,-49.135436,2,7,0,-30.88878
+648,180,Moravian,iii,Landmark Conference,-50.281592,2,8,0,-31.037972
+649,181,Southern Virginia,iii,USA South,-50.36298,3,7,0,-39.836517
+650,182,St. Olaf,iii,Minnesota,-50.409852,4,6,0,-32.254949
+651,183,Bethany (WV),iii,Presidents',-50.834066,4,6,0,-38.928354
+652,184,Bluffton,iii,Heartland,-50.896879,2,8,0,-29.651453
+653,185,Illinois College,iii,Midwest,-51.40651,5,5,0,-54.391998
+654,186,Centenary (LA),iii,Southern Collegiate Athletic,-51.915793,3,6,0,-45.967495
+655,187,St. Lawrence,iii,Liberty League,-52.40701,3,7,0,-36.910358
+656,188,Wisconsin Lutheran,iii,NACC,-52.552001,4,6,0,-51.323353
+657,189,Lakeland,iii,NACC,-53.277469,4,6,0,-51.665955
+658,190,Curry,iii,Commonwealth Coast,-53.325099,4,6,0,-44.517393
+659,191,St. Scholastica,iii,Minnesota,-53.416488,1,9,0,-32.436525
+660,192,Juniata,iii,Landmark Conference,-53.725817,2,8,0,-35.446114
+661,193,William Paterson,iii,New Jersey,-54.150366,1,9,0,-30.050938
+662,194,Hiram,iii,Presidents',-54.598925,4,6,0,-49.347078
+663,195,Norwich,iii,NEWMAC,-54.986701,3,7,0,-38.075327
+664,196,Azusa Pacific,iii,So. Cal.,-55.509701,2,7,0,-38.587658
+665,197,Widener,iii,Mid Atlantic,-55.730455,2,8,0,-41.720611
+666,198,Sewanee,iii,Southern Athletic,-56.325913,1,9,0,-32.402408
+667,199,Plymouth State,iii,MSCAC,-56.677671,4,5,0,-53.477839
+668,200,SUNY Maritime,iii,NEWMAC,-56.703904,2,8,0,-31.886
+669,201,Westfield State,iii,MSCAC,-57.227978,4,5,0,-51.65069
+670,202,Nichols,iii,Commonwealth Coast,-58.136099,2,8,0,-38.05194
+671,203,Cornell (IA),iii,Midwest,-58.261746,4,6,0,-50.494166
+672,204,Elmhurst,iii,CCIW,-58.44726,1,9,0,-28.584208
+673,205,McDaniel,iii,Centennial,-58.666084,1,9,0,-26.143644
+674,206,Grinnell,iii,Midwest,-59.546375,5,5,0,-54.66338
+675,207,Willamette,iii,Northwest,-59.664998,1,9,0,-31.199794
+676,208,Vermont State Castleton,iii,New Jersey,-60.098041,2,8,0,-37.353552
+677,209,Buena Vista,iii,American Rivers,-60.310187,2,8,0,-40.160575
+678,210,Westminster (MO),iii,Upper Midwest,-60.38143,7,3,0,-71.255513
+679,211,Rhodes,iii,Southern Athletic,-60.716209,2,8,0,-29.657496
+680,212,Manchester,iii,Heartland,-60.819084,1,9,0,-39.914677
+681,213,Austin,iii,Southern Collegiate Athletic,-61.186563,2,8,0,-48.949426
+682,214,Apprentice School,iii,Independent DIII,-61.224362,1,3,0,-44.692251
+683,215,Ripon,iii,Midwest,-61.352408,3,7,0,-50.548016
+684,216,Averett,iii,Old Dominion,-61.370257,3,7,0,-41.690608
+685,217,Keystone,iii,Independent DIII,-62.166518,2,6,0,-32.620568
+686,218,Anderson (IN),iii,Heartland,-62.262357,2,8,0,-39.485668
+687,43,Mount Mercy,unknown,Independent,-62.296375,0,1,0,-59.546375
+688,219,Hamline,iii,Minnesota,-62.475635,1,9,0,-34.231498
+689,220,Martin Luther,iii,Upper Midwest,-63.42088,5,5,0,-62.317285
+690,221,Buffalo State,iii,Liberty League,-63.590228,1,9,0,-32.657953
+691,222,Lyon,iii,Southern Collegiate Athletic,-63.889763,3,7,0,-47.530932
+692,223,Methodist,iii,USA South,-64.649642,1,9,0,-41.968606
+693,224,Saint Francis,iii,Presidents',-65.953429,0,8,0,-35.168058
+694,225,Guilford,iii,Old Dominion,-66.000029,1,9,0,-37.308128
+695,226,FDU Florham,iii,Mid Atlantic,-66.589946,0,10,0,-37.978877
+696,44,Andrew,unknown,Independent,-71.379712,0,1,0,-15.629712
+697,227,Fitchburg State,iii,MSCAC,-71.442377,1,8,0,-51.837316
+698,228,Whittier,iii,So. Cal.,-71.788903,1,9,0,-44.876277
+699,229,Minnesota Morris,iii,Upper Midwest,-71.898957,3,7,0,-61.649338
+700,230,Beloit,iii,Midwest,-72.028542,2,8,0,-51.752667
+701,231,Oberlin,iii,North Coast,-72.956331,0,10,0,-23.114544
+702,232,Rockford,iii,NACC,-73.135019,1,9,0,-50.835742
+703,233,Thiel,iii,Presidents',-74.57712,0,10,0,-31.590671
+704,45,New England College,unknown,Independent,-75.992074,2,8,0,-44.511341
+705,234,Knox,iii,Midwest,-76.183428,1,9,0,-53.146552
+706,235,Hilbert,iii,Empire 8,-77.116953,0,10,0,-35.406999
+707,236,Dean,iii,MSCAC,-78.250239,1,8,0,-52.152221
+708,237,Greenville,iii,Upper Midwest,-78.695953,3,7,0,-59.056383
+709,238,Crown,iii,Upper Midwest,-79.560874,2,8,0,-62.159103
+710,239,Maine Maritime,iii,Commonwealth Coast,-79.815061,0,10,0,-44.509664
+711,240,Lawrence,iii,Midwest,-81.46705,1,9,0,-54.809254
+712,241,Gallaudet,iii,Southern Collegiate Athletic,-85.63408,0,7,0,-58.304133
+713,242,Eureka,iii,NACC,-87.073874,0,10,0,-50.050762
+714,46,Cetys University,unknown,Independent,-116.538903,0,1,0,-71.788903
