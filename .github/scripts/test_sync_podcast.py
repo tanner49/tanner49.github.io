@@ -1,5 +1,6 @@
 """Regression coverage for feed outages that previously failed scheduled deploys."""
 import io
+import json
 import tempfile
 import unittest
 import urllib.error
@@ -16,6 +17,24 @@ RSS = b'''<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channe
 <pubDate>Wed, 25 Nov 2026 12:00:00 GMT</pubDate><description>Episode summary</description>
 <enclosure type="audio/mpeg" url="https://example.com/audio.mp3"/></item>
 </channel></rss>'''
+
+
+def catalog(complete=True):
+    show = {'kind': 'podcast', 'collectionId': sync.APPLE_SHOW_ID,
+            'feedUrl': sync.FEED, 'artworkUrl600': 'https://example.com/art.jpg',
+            'trackCount': 2}
+    older = {'kind': 'podcast-episode', 'collectionId': sync.APPLE_SHOW_ID,
+             'trackName': 'Older episode', 'trackId': 1, 'episodeContentType': 'audio',
+             'releaseDate': '2026-11-09T16:35:54Z', 'trackTimeMillis': 6883000,
+             'trackViewUrl': 'https://podcasts.apple.com/us/podcast/older?i=1',
+             'episodeUrl': 'https://example.com/old.mp3'}
+    newer = dict(older, trackName='New & current', trackId=2,
+                 releaseDate='2026-12-07T17:15:13Z', trackTimeMillis=5956000,
+                 trackViewUrl='https://podcasts.apple.com/us/podcast/newer?i=2',
+                 episodeUrl='https://example.com/new.mp3',
+                 shortDescription='New episode summary')
+    return io.BytesIO(json.dumps({'results': [show, older, newer] if complete
+                                  else [show, older]}).encode())
 
 
 def forbidden():
@@ -51,10 +70,36 @@ class FeedTests(unittest.TestCase):
             destination = root / 'podcast/index.html'
             destination.parent.mkdir()
             destination.write_text('Existing page', encoding='utf-8')
-            with patch.object(sync, 'ROOT', root), patch.object(sync, 'fetch', side_effect=forbidden()):
-                with self.assertRaisesRegex(RuntimeError, 'All official podcast feeds failed'):
+            with patch.object(sync, 'ROOT', root), \
+                    patch.object(sync, 'fetch', side_effect=forbidden()), \
+                    patch.object(sync.urllib.request, 'urlopen', side_effect=forbidden()):
+                with self.assertRaisesRegex(RuntimeError, 'All podcast metadata sources failed'):
                     sync.render()
             self.assertEqual(destination.read_text(encoding='utf-8'), 'Existing page')
+
+    def test_apple_fallback_sorts_and_renders_both_episodes(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            template = root / '.github/templates/podcast.html'
+            template.parent.mkdir(parents=True)
+            template.write_text('{{EPISODES}} {{ARTWORK}} {{DESCRIPTION}}', encoding='utf-8')
+            (root / 'podcast').mkdir()
+            with patch.object(sync, 'ROOT', root), \
+                    patch.object(sync, 'fetch', side_effect=forbidden()) as fetch, \
+                    patch.object(sync.urllib.request, 'urlopen', return_value=catalog()) as lookup:
+                sync.render()
+            self.assertEqual(fetch.call_count, 2)
+            self.assertEqual(lookup.call_args.args[0].full_url, sync.APPLE_CATALOG)
+            html = (root / 'podcast/index.html').read_text(encoding='utf-8')
+            self.assertLess(html.index('New &amp; current'), html.index('Older episode'))
+            self.assertIn('https://example.com/new.mp3', html)
+            self.assertIn('Open in Apple Podcasts', html)
+            self.assertIn('1 hr 39 min', html)
+
+    def test_partial_apple_catalog_is_rejected(self):
+        with patch.object(sync.urllib.request, 'urlopen', return_value=catalog(False)):
+            with self.assertRaisesRegex(ValueError, 'full audio episode list'):
+                sync.apple_catalog_channel()
 
     def test_fallback_renders_audio_and_escapes_title(self):
         with tempfile.TemporaryDirectory() as directory:
